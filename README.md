@@ -18,4 +18,5 @@ A lightweight, offline-first clipboard manager application for Android built wit
 ## Getting Started
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/mfaziil/ZilBoard.git](https://github.com/mfaziil/ZilBoard.git)
+   git clone https://github.com/mfaziil/ZilBoard.git
+
